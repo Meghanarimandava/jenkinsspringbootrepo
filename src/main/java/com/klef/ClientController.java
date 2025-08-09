@@ -12,10 +12,11 @@ public class ClientController
 		return "CI/CD and Cloud DevOps";
 		
 	}
-	@GetMapping("/demo")
-	public String demo()
+
+	@GetMapping("/test")
+	public String test()
 	{
-		return "Jenkins Demo";
+		return "Deploy Spring Boot using Jenkins";
 		
 	}
 
